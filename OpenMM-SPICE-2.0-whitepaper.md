@@ -6,7 +6,7 @@ The purpose of this document is to collect information about the datasets we int
 
 We propose to collect for each dataset the following information (to later be pulled into `README.md` files for each dataset):
 * **Dataset Name:**
-* **Location:** https://github.com/openmm/spice-dataset/tree/main/water
+* **Location:** 
 * **Rationale:**
 * **Molecular composition:**
 * **Structure generation strategy:**
