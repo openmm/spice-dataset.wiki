@@ -26,7 +26,7 @@ We propose to collect for each dataset the following information (to later be pu
 * **Molecular composition:** Water molecules only
 * **Structure generation strategy:** This collection contains 1000 conformations for a cluster of 30 water molecules extracted from bulk water simulations at 300 K and 1 atm.
 * **QCFractal dataset type:** SinglePointDataset
-* **Level(s) of theory used:** 
+* **Level(s) of theory used:** `mp2/cc-pv[tq]z + D:ccsd(t)/cc-pvdz` (high level) ; `ωB97M-D3BJ/def2-TZVPPD` (SPICE default) ; `B3LYP-D3BJ/DZVP` (OpenFF default) ; `GFN2-xTB` (pretraining default)
 * **Properties computed:** energy, gradient
 * **Priority:** High
 * **Owner:** Peter Eastman (@peastman)
