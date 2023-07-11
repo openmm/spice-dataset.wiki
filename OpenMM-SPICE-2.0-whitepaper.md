@@ -49,21 +49,48 @@ We propose to collect for each dataset the following information (to later be pu
 * **Structure generation strategy:** This collection contains 1000 conformations for a cluster of 30 water molecules extracted from bulk water simulations using the `amoeba2018.xml` force field at 300 K and 1 atm.
 * **QCFractal dataset type:** SinglePointDataset
 * **Level(s) of theory to be used:** 
-* **Properties computed:** energy, gradient
+* **Properties to be computed:** energy, gradient
 * **Priority:** High
 * **Owner:** Peter Eastman (@peastman)
 
 ### Proposed Datasets
 
-#### Enamine Building Blocks
+#### Enamine REALSpace couplings
 
-* **Dataset Name:** Enamine building blocks
+* **Dataset Name:** Enamine REALSpace coupling chemistries
 * **Location:** 
-* **Rationale:** To describe the Enamine REALSpace virtual synthetic library, this dataset includes the Enamine building blocks collection
-* **Molecular composition:** Enamine building blocks collection
+* **Rationale:** To describe the Enamine REALSpace virtual synthetic library, this dataset includes a diverse subset of coupling chemistries used to link Enamine building blocks within Enamine REALSpace
+* **Molecular composition:** Enamine REALSpace coupling chemistries
 * **Structure generation strategy:** Thermalization at 300K
 * **QCFractal dataset type:** SinglePointDataset
-* **Level(s) of theory used:** `mp2/cc-pv[tq]z + D:ccsd(t)/cc-pvdz` (high level) ; `ωB97M-D3BJ/def2-TZVPPD` (SPICE default) ; `B3LYP-D3BJ/DZVP` (OpenFF default) ; `GFN2-xTB` (pretraining default)
-* **Properties computed:** energy, gradient
+* **Level(s) of theory to be used:** SPICE, OpenFF, Pretraining
+* **Properties to be computed:** energy, gradient
 * **Priority:** High
-* **Owner:** Peter Eastman (@peastman)
+* **Owner:**
+
+#### PDB Chemical Components Dictionary
+
+* **Dataset Name:** PDB Chemical Components Dictionary (CCD) facile subset
+* **Location:** 
+* **Rationale:** To ensure that much of the Protein Databank (PDB) can be simulated, this dataset contains a facile subset of the CCD that contains common elements and no metals
+* **Molecular composition:** PDB CCD subset with common elements and no metals
+* **Structure generation strategy:** Thermalization at 300K
+* **QCFractal dataset type:** SinglePointDataset
+* **Level(s) of theory to be used:** SPICE, OpenFF, Pretraining
+* **Properties to be computed:** energy, gradient
+* **Priority:** High
+* **Owner:**
+
+#### Enamine REALSpace couplings
+
+* **Dataset Name:** Enamine REALSpace coupling chemistries
+* **Location:** 
+* **Rationale:** To describe the Enamine REALSpace virtual synthetic library, this dataset includes a diverse subset of coupling chemistries used to link Enamine building blocks within Enamine REALSpace
+* **Molecular composition:** Enamine REALSpace coupling chemistries
+* **Structure generation strategy:** Thermalization at 300K
+* **QCFractal dataset type:** SinglePointDataset
+* **Level(s) of theory to be used:** SPICE, OpenFF, Pretraining
+* **Properties to be computed:** energy, gradient
+* **Priority:** High
+* **Owner:**
+
