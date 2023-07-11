@@ -68,15 +68,28 @@ We propose to collect for each dataset the following information (to later be pu
 * **Priority:** High
 * **Owner:**
 
-#### PDB Chemical Components Dictionary
+#### PDB Chemical Components Dictionary (simple)
 
-* **Dataset Name:** PDB Chemical Components Dictionary (CCD) facile subset
+* **Dataset Name:** PDB Chemical Components Dictionary (CCD) simple subset
 * **Location:** 
 * **Rationale:** To ensure that much of the Protein Databank (PDB) can be simulated, this dataset contains a facile subset of the CCD that contains common elements and no metals
 * **Molecular composition:** PDB CCD subset with common elements and no metals
 * **Structure generation strategy:** Thermalization at 300K
 * **QCFractal dataset type:** SinglePointDataset
 * **Level(s) of theory to be used:** SPICE, OpenFF, Pretraining
+* **Properties to be computed:** energy, gradient
+* **Priority:** High
+* **Owner:**
+
+#### PDB Chemical Components Dictionary (advanced)
+
+* **Dataset Name:** PDB Chemical Components Dictionary (CCD) facile subset
+* **Location:** 
+* **Rationale:** To ensure that much of the Protein Databank (PDB) can be simulated, this dataset contains a facile subset of the CCD that contains metals and heavier elements
+* **Molecular composition:** PDB CCD subset with metals and heavier elements
+* **Structure generation strategy:** Thermalization at 300K
+* **QCFractal dataset type:** SinglePointDataset
+* **Level(s) of theory to be used:** (Likely needs higher levels of theory)
 * **Properties to be computed:** energy, gradient
 * **Priority:** High
 * **Owner:**
