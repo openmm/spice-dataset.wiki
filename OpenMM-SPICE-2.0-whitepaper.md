@@ -20,8 +20,11 @@ The purpose of this document is to collect information about the datasets we int
 
 ### Proposed levels of theory
 
+* **Very high level for some subset:** `dlpno-mp2`
+* **Potential improved basis set for some subset:** ωB97M-D3BJ/def2-QZVPPD
+  * Rationale: Error goes from ~3.5 kcal/mol to <1 kcal/mol, but much more expensive
 * **Need higher levels of theory for open-shell metals:** ?
-* **High level:** `mp2/cc-pv[tq]z + D:ccsd(t)/cc-pvdz`
+* **CBS:** Could extrapolate CCSD(T)*/CBS via similar approach used in [ANI1ccx](https://www.nature.com/articles/s41597-020-0473-z) paper
 
 ## Dataset type
 
