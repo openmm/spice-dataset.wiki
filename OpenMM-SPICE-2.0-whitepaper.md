@@ -63,19 +63,6 @@ We propose to collect for each dataset the following information (to later be pu
 
 ### Proposed Datasets
 
-#### Enamine REALSpace couplings
-
-* **Dataset Name:** Enamine REALSpace coupling chemistries
-* **Location:** 
-* **Rationale:** To describe the Enamine REALSpace virtual synthetic library, this dataset includes a diverse subset of coupling chemistries used to link Enamine building blocks within Enamine REALSpace
-* **Molecular composition:** Enamine REALSpace coupling chemistries
-* **Structure generation strategy:** Thermalization at 300K
-* **QCFractal dataset type:** SinglePointDataset
-* **Level(s) of theory to be used:** SPICE, OpenFF, Pretraining
-* **Properties to be computed:** energy, gradient
-* **Priority:**
-* **Owner:**
-
 #### PDB Chemical Components Dictionary (simple)
 
 * **Dataset Name:** PDB Chemical Components Dictionary (CCD) simple subset
@@ -98,6 +85,19 @@ We propose to collect for each dataset the following information (to later be pu
 * **Structure generation strategy:** Thermalization at 300K
 * **QCFractal dataset type:** SinglePointDataset
 * **Level(s) of theory to be used:** (Likely needs higher levels of theory)
+* **Properties to be computed:** energy, gradient
+* **Priority:**
+* **Owner:**
+
+#### Enamine REALSpace couplings
+
+* **Dataset Name:** Enamine REALSpace building blocks
+* **Location:** 
+* **Rationale:** To describe the Enamine REALSpace virtual synthetic library, this dataset includes a diverse subset of Enamine building blocks
+* **Molecular composition:** [Enamine building blocks](https://enamine.net/building-blocks)
+* **Structure generation strategy:** Thermalization at 300K
+* **QCFractal dataset type:** SinglePointDataset
+* **Level(s) of theory to be used:** SPICE, OpenFF, Pretraining
 * **Properties to be computed:** energy, gradient
 * **Priority:**
 * **Owner:**
