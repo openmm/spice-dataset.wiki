@@ -25,6 +25,7 @@ The purpose of this document is to collect information about the datasets we int
   * Rationale: Error goes from ~3.5 kcal/mol to <1 kcal/mol, but much more expensive
 * **Need higher levels of theory for open-shell metals:** ?
 * **CBS:** Could extrapolate CCSD(T)*/CBS via similar approach used in [ANI1ccx](https://www.nature.com/articles/s41597-020-0473-z) paper
+* **Orbnet-like features:** Doesn't cost anything during these calculations, but would be expensive to do externally. Costs storage space, however. HF with localization, as in [Orbnet](https://arxiv.org/abs/2007.08026)?
 
 ## Dataset type
 
