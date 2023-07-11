@@ -123,7 +123,7 @@ We propose to collect for each dataset the following information (to later be pu
 * **Molecular composition:** Fragments from pairs of interacting residues from the PDB where at least one fragment is an organic ion, interacting directly or via solvent bridges.
 * **Structure generation strategy:** Geometries extracted directly from the PDB
 * **QCFractal dataset type:** 
-* **Level(s) of theory to be used:** (**Likely needs to be a better level of theory than SPICE 1.0**)
+* **Level(s) of theory to be used:** SPICE 1.0, OpenFF
 * **Properties to be computed:** energy, gradient
 * **Priority:**
 * **Owner:**
