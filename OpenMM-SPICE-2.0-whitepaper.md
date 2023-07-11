@@ -20,6 +20,7 @@ The purpose of this document is to collect information about the datasets we int
 
 ### Proposed levels of theory
 
+* **Need higher levels of theory for open-shell metals:** ?
 * **High level:** `mp2/cc-pv[tq]z + D:ccsd(t)/cc-pvdz`
 
 ## Dataset type
