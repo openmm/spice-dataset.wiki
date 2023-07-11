@@ -63,6 +63,11 @@ We propose to collect for each dataset the following information (to later be pu
 
 ### Proposed Datasets
 
+#### Solvated small molecules
+
+#### Amino acid : ligand interactions from the PDB
+
+
 #### PDB Chemical Components Dictionary (simple)
 
 * **Dataset Name:** PDB Chemical Components Dictionary (CCD) simple subset
